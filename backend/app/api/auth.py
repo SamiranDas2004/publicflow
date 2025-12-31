@@ -74,6 +74,8 @@ def signup(request: UserSignupRequest, db: Session = Depends(get_db)):
     )
 
 
+
+
 @router.post("/login", response_model=TokenResponse)
 def login(request: UserLoginRequest, db: Session = Depends(get_db)):
     """User login"""
